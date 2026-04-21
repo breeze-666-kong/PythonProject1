@@ -1,0 +1,11 @@
+s= "Hello World"
+num= s.count("o")
+print(num)
+a= s.upper()
+print(a)
+b= s.lower()
+print(b)
+print(s.find("o"))
+print(s.rfind("o"))
+c= s.replace(" ",",")
+print(c)
